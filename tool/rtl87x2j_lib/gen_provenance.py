@@ -230,7 +230,7 @@ def main():
                 "(see cflags).\n")
         yaml.safe_dump(rec, f, sort_keys=False, width=1000)
 
-    frozen = run(["west", "manifest", "--freeze"], cwd=mr)
+    frozen = run(["west", "manifest", "--freeze", "--active-only"], cwd=mr)
     os.makedirs(os.path.dirname(os.path.realpath(a.frozen)), exist_ok=True)
     with open(a.frozen, "w") as f:
         f.write(frozen + "\n")

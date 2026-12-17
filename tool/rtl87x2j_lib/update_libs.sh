@@ -85,7 +85,7 @@ SDK=$MR/realtek
 LIBS=(
 	"driver|$SDK/driver|proj/rtl87x2j/defconfig.driver.RTL87x2J.bank0|lib/rtl87x2j/gcc/libdriver.a|libdriver.a"
 	"kernel|$SDK/kernel|proj/proj/rtl87x2j/defconfig.kernel.RTL87x2J|lib/rtl87x2j/gcc/libkernel.a|libkernel.a"
-	"usb|$SDK/subsys/usb|proj/rtl87x2j/gcc/defconfig.usb.RTL87x2J|lib/rtl87x2j/gcc/libusb.a|librtl87x2j_usb.a"
+	"usb|$SDK/subsys/usb|proj/rtl87x2j/gcc/defconfig.usb.RTL87x2J|lib/rtl87x2j/gcc/libusb_hal.a|librtl87x2j_usb.a"
 )
 
 die() { echo "ERROR: $*" >&2; exit 1; }
